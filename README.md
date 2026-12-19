@@ -4,7 +4,7 @@
 I am studying computer engineering at Uludağ University in Türkiye.
 
 ## Contact Me
-<p><a href="www.linkedin.com/in/ahmed-talha-orhan-b5b765443" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
+<p><a href="https:// www.linkedin.com/in/ahmed-talha-orhan-b5b765443" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
 
 ## GitHub Stats
 
